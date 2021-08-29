@@ -29,5 +29,5 @@
     - 유닛, 통합, e2e 테스트는 각각 범위가 다르며 목적도 조금씩 다르다. 테스트로직은 국소부분의 유닛테스트를 관리하거나 e2e 테스트를 도입할 여력이 있는 팀에서 도입을 고려하는것을 추천한다. 유닛, 통합에 대해서는 중요한 비지니스 로적에만 선택적으로 적용하고 모든 부분에 적용할 필요는 없다고 생각한다. 각 팀원이 커밋하는 시점에 테스트를 돌린다면 비교적 간단하고 빠르게 테스트 할 수 있는 필수 테스트만 돌리고 e2e의 경우 테스트 시간도 오래 걸리고 범위도 넓기 때문에 스테이딩 배포에 실시하는게 낫다고 본다. 유닛테스트의 경우도 범위에 따라 테스트 시점이 달라져야 한다고보고 중요한건 너무 빈번한 테스트 때문에 작업에 딜레이가 생겨서 안된다고 보며 간단하고 필수적인 부분은 commit 시점에 체크하고 범위가 넓다면 브런치단위로 병합시점에 하는게 낫다고 본다.( 시니어 프론트엔드 개발자 의견)
 
 ## 참고
-[React Test 시리즈](https://jbee.io/react/testing-0-react-testing-intro/)
+[React Test 시리즈](https://jbee.io/react/testing-0-react-testing-intro/) \n
 [초보자를 위한 React Test](https://blog.rhostem.com/posts/2020-10-14-beginners-guide-to-testing-react-1#the_application_to_test)
