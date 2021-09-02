@@ -97,11 +97,15 @@ console.log(result);
   - https://developer.mozilla.org/ko/docs/Web/API/EventTarget/addEventListener#%EB%A9%94%EB%AA%A8%EB%A6%AC_%EC%9D%B4%EC%8A%88
   - 리액트의 useCallback을 같이 사용하면 더 좋을 것 같다.
 
-
+#### useCallback
+- 함수 memoization(메모이제이션)하기 위해 사용되는 hook 함수
+- 컴포넌트 안에 함수가 선언이 되어 있다면 해당 컴포넌트가 렌더링 될 때 마다 새로운 함수가 생성 됨
+  - course_info가 페이지 그 자체이므로 렌더링이 다시 될일은 없어서 useCallback을 사용해도 아무런 효과가 없을 것 같다.
 
 ## 참고 문헌
 - https://medium.com/@la.place/higher-order-function-%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80-1c61e0bea79
 - [고차 함수 이해하기](https://velog.io/@jakeseo_me/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%9D%BC%EB%A9%B4-%EC%95%8C%EC%95%84%EC%95%BC-%ED%95%A0-33%EA%B0%80%EC%A7%80-%EA%B0%9C%EB%85%90-22-%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EA%B3%A0%EC%B0%A8-%ED%95%A8%EC%88%98Higher-Order-Function-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)
+- [useCallback](https://www.daleseo.com/react-hooks-use-callback/)
 
 ### 블로그 원본
 - https://velog.io/@gth1123/HOF
