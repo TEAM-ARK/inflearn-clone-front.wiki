@@ -101,6 +101,7 @@ console.log(result);
 - 함수 memoization(메모이제이션)하기 위해 사용되는 hook 함수
 - 컴포넌트 안에 함수가 선언이 되어 있다면 해당 컴포넌트가 렌더링 될 때 마다 새로운 함수가 생성 됨
   - course_info가 페이지 그 자체이므로 렌더링이 다시 될일은 없어서 useCallback을 사용해도 아무런 효과가 없을 것 같다.
+    - 그래서 useCallback으로 바꾼 코드를 커밋하려다가 의미없는 것 같아서 반영하지 않았다.
 
 ## 참고 문헌
 - https://medium.com/@la.place/higher-order-function-%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80-1c61e0bea79
