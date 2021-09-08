@@ -27,4 +27,4 @@ const MyApp: FC<AppProps> = ({ Component, pageProps }): AppProps) => {
 ```
  - nextjs에서 react-query 사용시 _app.js 페이지를 QueryClientProvider로 감싸야 한다
  - ReactQueryDevtools로 감싸면 dev tools의 사용이 가능하다
-  - 브라우저예 꽃 모양이 생기며 누르면 dev tools를 사용하여 데이터의 추적 및 캐싱 여부의 확인이 가능하다
+   - 브라우저 아래에 꽃 모양이 생기며 누르면 dev tools를 사용하여 데이터의 추적 및 캐싱 여부의 확인이 가능하다
