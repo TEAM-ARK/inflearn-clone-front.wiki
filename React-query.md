@@ -7,3 +7,22 @@
  - dev tool 제공
 
 ## React-query with nextjs
+ - nextjs에서 react-query 사용시 _app.js 페이지를 QueryClientProvider로 감싸야 한다
+```typescript
+const reactQueryClient = new QueryClient({
+  defaultOptions: {
+    queries: {
+      staleTime: 5 * 1000,
+    }
+  }
+})
+
+const MyApp: FC<AppProps> = ({ Component, pageProps }): AppProps) => {
+	return (
+		<QueryClientProvider client={reactQueryClient}>
+			<ReactQueryDevtools initialIsOpen={false} />
+			<Component {...pageProps} />
+		</QueryClientProvider>
+	)
+}
+```
