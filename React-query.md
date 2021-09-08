@@ -34,9 +34,6 @@ const MyApp: FC<AppProps> = ({ Component, pageProps }): AppProps) => {
  1. queries: 비동기 데이터를 받아오기 위한 기능
  2. mutation: post/update/delete의 요청을 위한 기능
  3. queries cache: 데이터 캐싱  
-
-
- 
  - staleTime: 기본 쿼리가 stale 상태가 되기까지 소요되는 시간, default는 바로 stale 상태로 변함
  - cacheTime: inactive 쿼리가 캐시에서부터 삭제되기까지 소요되는 시간, default는 5분
    - inactive: 캐싱되어 있는 데이터가 사용되고 있지 않을 경우 inactive 상태가 된다 -> 캐시 데이터의 사용 여부 확인
@@ -74,5 +71,4 @@ return (
   </>
 )
 ```
-
- - 
+- ㅇㅇ
