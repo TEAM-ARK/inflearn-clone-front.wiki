@@ -149,3 +149,8 @@ const { isLoading, isError, error, data } = useQuery<IPerson, Error>(['person', 
 });
 ```
 - depending query는 쿼리를 동기적으로 동작하고 싶을때 사용한다. 위와 같이 설정하면 첫 번째 useQuery 훅이 실행되기까지 두 번째 훅은 동작하지 않는다
+## 참고
+[React tutorial](https://www.youtube.com/watch?v=KSi7KVc4IDU&list=PLzYM-WGWIJDTMei3yRgQtiDGlUdP1ydw3)  
+
+
+[React query 서버 상태 관리](https://blog.rhostem.com/posts/2021-02-01T00:00:00.000Z)
