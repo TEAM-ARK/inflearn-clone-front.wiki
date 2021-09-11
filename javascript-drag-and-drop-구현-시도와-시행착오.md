@@ -17,8 +17,8 @@ transform: translate3d(0px, 0px, 0px);
 이전에 drag and drop api를 사용해본 적이 없었다.
 그래서 먼저 drag and drop이 어떤식으로 동작하는지 알아야 했다.
 구글에서 간단한 예제 부터 따라해보았다.
-[간단한 드래그앤 드랍 예제1](https://www.digitalocean.com/community/tutorials/js-drag-and-drop-vanilla-js)
-[애니메이션 없는 드래그앤 드랍 리스트](https://codepen.io/fitri/pen/VbrZQm)
+- [간단한 드래그앤 드랍 예제1](https://www.digitalocean.com/community/tutorials/js-drag-and-drop-vanilla-js)
+- [애니메이션 없는 드래그앤 드랍 리스트](https://codepen.io/fitri/pen/VbrZQm)
 
 #### 1-1. drag and drop event sequence
 drag 에서 drop까지 발생되는 이벤트의 순서는 다음과 같다.
