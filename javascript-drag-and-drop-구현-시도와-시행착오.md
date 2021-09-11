@@ -83,7 +83,7 @@ parentNode의 children을 배열에 담아서 selectedNode index와 자리를 �
 // javascript
 const liList = container.children;
 let liArray = Array.prototype.slice.call(liList);
-// 배열내 순서 변경
+// 배열의 순서 변경는 생략 함
 liArray.forEach(item => {
   container.append(item);
 });
