@@ -5,8 +5,8 @@
 <br />
 
 ## **📜 Front End**
-  - [**[CSS]** 반응형 웹 가로 기준](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/%EB%B0%98%EC%9D%91%ED%98%95-%EC%9B%B9-%EA%B0%80%EB%A1%9C-%ED%94%BD%EC%85%80-%EA%B8%B0%EC%A4%80)
-  - [_**[Javscript]**_ High Order Function](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/High-Order-Function)
+  - [[_**CSS**_] 반응형 웹 가로 기준](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/%EB%B0%98%EC%9D%91%ED%98%95-%EC%9B%B9-%EA%B0%80%EB%A1%9C-%ED%94%BD%EC%85%80-%EA%B8%B0%EC%A4%80)
+  - [[Javscript] High Order Function](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/High-Order-Function)
   - [[Javascript] JS drag and drop 구현 및 시행착오](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/javascript-drag-and-drop-%EA%B5%AC%ED%98%84-%EC%8B%9C%EB%8F%84%EC%99%80-%EC%8B%9C%ED%96%89%EC%B0%A9%EC%98%A4)
   - [[React] React list component with Redux](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/React-list-component-with-Redux)
   - [[React] React query](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/React-query)
