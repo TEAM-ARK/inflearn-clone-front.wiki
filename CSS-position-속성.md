@@ -49,3 +49,5 @@
 
 ### initial
 - 속성 초기화이다
+
+- [CSS 컨텐츠 중앙정렬 방법 모음](https://brunch.co.kr/@skykamja24/514)
