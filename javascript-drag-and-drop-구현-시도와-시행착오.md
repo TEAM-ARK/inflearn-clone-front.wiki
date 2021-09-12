@@ -148,12 +148,12 @@ dragstart는 drop전까지 한번만 발생되기 때문에 dragstart의 event.t
 
 dragenter에서 비교 후 애니메이션을 주고 노드 위치를 애니메이션이 끝날 때 setTimeout을 사용해서 바꿔주려했으나 하나씩 할땐 문제가 없지만 두개 이상 연속으로 지나가면서 애니메이션이 발생되어야 할 때 두번째 부턴 애니메이션이 동작하지 않는 문제가 있었다.
 
-- https://github.com/TaehwanGo/playground/commit/f3b17bcaeaa3381a74faa48155a5ce98a774ad08
+- [한 칸씩은 되지만 여러개를 빠르게 통과할 때 잘 되지 않음](https://github.com/TaehwanGo/playground/commit/f3b17bcaeaa3381a74faa48155a5ce98a774ad08)
 
 DOM을 먼저 바꾼 뒤 바뀌기 전 위치로 translateY로 이동 시킨 후 다시 원점으로 이동하면서 애니메이션을 동작시키려 했으나 1-3. 의 문제가 있었다.
 - 먼저 이동 시킨 후(translateY(distance)) 나중에 애니메이션과 원점으로 이동하려 했으나(transition: transform ${transitionTime}ms; transform: translateY(${0}px))
 - translateY(distance)이 먼저 적용되고 애니메이션이 나중에 적용되는 것이 아닌 두개가 한번에 적용되어 화면에 렌더링이 되어서 translateY(${0}px)만 적용되는 문제가 있었다.
-- https://github.com/TaehwanGo/playground/commit/caf9ad9f00beeaa43cca6b411350df98d26381e1
+- [HTML위치 변경 후 애니메이션을 주려고 했던 코드](https://github.com/TaehwanGo/playground/commit/caf9ad9f00beeaa43cca6b411350df98d26381e1)
 
 
 ## 결론
