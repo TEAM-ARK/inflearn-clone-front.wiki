@@ -47,6 +47,7 @@ function App () {
 컴포넌트를 만들고 App에서 렌더링 시킨다.
   
 위의 코드들은 다음과 같은 흐름을 가지게 된다.
+  
 ![리엑트 포탈 흐름](https://github.com/MinwooJJ/wiki-images/blob/main/%ED%8F%AC%ED%83%88%20%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0.JPG?raw=true)
   
 <Portal />의 children으로 컨텐츠가 전달된다. 이렇게 전달된 컨텐츠는 Portal에서 children으로 변환되고 이전에 정의하였던 #global-portal을 탐색하여 .createPortal의 매개변수로 들어가 실행된다. 이러한 과정 이 후 global-portal의 children이 렌더링되는 것이다.
