@@ -147,30 +147,30 @@ npm install은 개별 패키지 및 dependencies에서 가능한 최신 버전�
 여담으로 모르고 보면 둘이 유사해 보이고 npm ci가 더 나아 보여서 npm ci만 사용하면 되는 거 아닌가 싶은 생각이 처음에 들었지만, 이렇게 꼼꼼히 따져보니 공통된 기능을 하는 명령어가 아니고 개발 상황에 따라 사용되는 명령어가 다르기에 어느 것이 옳고 그르다, 더 낫고 별로다 라고 할 수 없는 것 같다는 생각을 하게 되었다.
 
 ## 참고
-### 개인 블로그 원본
-https://blog.naver.com/dudu1104/222509189411
-
-### npm install과 npm ci의 차이
+**npm install과 npm ci의 차이**   
 [npm install 시 package-lock.json이 변경되는 이유](https://stackoverflow.com/questions/45022048/why-does-npm-install-rewrite-package-lock-json?rq=1)   
 [npm install을 사용하지 말아야 할 때](https://devhyun.com/blog/post/8)   
 [npm install과 npm ci의 차이 설명 및 package-lock.json이 존재하는 이유와 어떻게 동작하는가](https://lucasfcosta.com/2020/10/17/lockfile-guide.html)   
 
-### npm install
+**npm install**   
 [npm install 공식 문서](https://docs.npmjs.com/cli/v7/commands/npm-install)   
 [npm install 동작에 대한 설명](https://www.stackchief.com/tutorials/npm%20install%20%7C%20how%20it%20works)   
 
-### npm ci
+**npm ci**   
 [npm ci 공식 문서](https://docs.npmjs.com/cli/v7/commands/npm-ci)   
 [npm 5.7.0v 공개 당시 npm ci를 소개한 npm 공식 블로그](https://blog.npmjs.org/post/171139955345/v570.html)   
 [npm ci 실행 시 npm audit이 함께 실행되는지에 대한 글](https://github.com/npm/cli/issues/2703)   
 
-### package.json
+**package.json**   
 [package.json 공식 문서](https://docs.npmjs.com/cli/v7/configuring-npm/package-json)   
 [^(캐럿)과 ~(틸드)에 관한 설명](https://blog.outsider.ne.kr/1041)   
 
-### package-lock.json
+**package-lock.json**   
 [package-lock.json 이란](https://junwoo45.github.io/2019-10-02-package-lock/)   
 
-### npm-shrinkwrap
+**npm-shrinkwrap**   
 [npm shrinkwrap 공식 문서](https://blog.outsider.ne.kr/759)   
 [npm-shrinkwrap에 관한 설명](https://blog.outsider.ne.kr/759)
+
+## 개인 블로그 원본
+https://blog.naver.com/dudu1104/222509189411
