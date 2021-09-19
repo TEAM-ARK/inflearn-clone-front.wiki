@@ -103,7 +103,7 @@ In all the examples above, I used an object with an ID. You should do the same!
 
 I may even enforce this into the design to eliminate errors.
 
-### 고찰
+## 고찰
 - 타입스크립트를 사용하면서 타입이 맞지 않으면 일부로 타입을 맞추려는 코드들이 있다.(코드 4같은 경우)
 타입을 맞추기 위한 이런 것이 잘 하고 있는 것인지 아닌지 스스로 판단하기 어려운 것 같다.
 
@@ -125,5 +125,5 @@ I may even enforce this into the design to eliminate errors.
     </DynamicBox>
 ```
 
-### 개인 블로그 원문
+## 개인 블로그 원문
 - https://velog.io/@gth1123/react-drag-and-drop-list
