@@ -1,5 +1,5 @@
 지난번 순수 javascript만으로 animation이 있는 drag and drop list를 만들려다가 잘 되지 않았다.
-- [javascript drag and drop 구현 시도와 시행착오](https://velog.io/@gth1123/javascript-drag-and-drop-%EA%B5%AC%ED%98%84-%EC%8B%9C%EB%8F%84)
+- [javascript drag and drop 구현 시도와 시행착오](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/javascript-drag-and-drop-%EA%B5%AC%ED%98%84-%EC%8B%9C%EB%8F%84%EC%99%80-%EC%8B%9C%ED%96%89%EC%B0%A9%EC%98%A4)
 > javascript로 직접 구현하려 했으나 애니메이션발동 도중 DOM을 변경하거나
 (DOM 위치가 바뀌면 애니메이션이 바뀐 위치를 기준으로 동작하기 때문에 계산이 어렵다)
 애니메이션이 끝나기 전에 애니메이션의 도착지점을 변경하는 것이 어려워서 라이브러리를 사용하기로 했다
