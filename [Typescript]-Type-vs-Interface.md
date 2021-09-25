@@ -19,5 +19,8 @@
   - Type : 어떤 데이터의 타입을 결정하는 것
     - interface로 type을 정의하면 이것을 구현하는 class가 있는 것으로 오해할 수 있음
 
+### 예제 코드
+- [type vs interface 간단 예제](https://github.com/TaehwanGo/typescriptMaster/blob/master/typescript/9-advanced/9-1-interface.ts)
+
 ### 출처
 - 드림코딩
