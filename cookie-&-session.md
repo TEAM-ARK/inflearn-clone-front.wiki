@@ -61,6 +61,16 @@ Secure / HttpOnly / Path / Domain
 - 최근 검색 상품 추천
 - 장바구니
 
+document.cookie 프로퍼티를 이용하면 브라우저에서 쿠키에 접근이 가능하며 읽고 쓰기가 가능하다
+```
+// 쿠키 읽기
+alert( document.cookie ); // cookie1=value1; cookie2=value2;...
+
+// 쿠키 쓰기
+document.cookie = "user=John"; // 이름이 'user'인 쿠키의 값만 갱신함
+alert(document.cookie); // 모든 쿠키 보여주기
+```
+
 # Session
 쿠키만을 사용하여 아이디, 비밀번호를 쿠키에 저장한다면 로그인 상태의 유지는 가능하나 보안상 큰 문제가 발생한다. Session은 비밀번호와 같은 인증 정보를 쿠키에 저장하지 않고 사용자 식별자인 `JSESSIONID`를 저장한다. 서버에는 인증 정보 및 ID에 해당하는 로그인 상태, 시간, 만료기한 등의 정보를 저장한다. 서버는 보안상의 문제로 인증에 Session을 사용한다.
 
@@ -80,5 +90,5 @@ Secure / HttpOnly / Path / Domain
 보안
 세션 아이디를 훔친다면 사용자 정보를 사용하여 로그인이 가능하다. https로 통신하는것이 보안상 좋으며 쿠키와 마찬가지로 세션의 옵션을 secure true로 하면 https에서만 요청/응답이 가능하며 HttpOnly true로 하면 JS를 통하여 세션 쿠키를 사용할 수 없도록 강제가 가능하다
 
-참고
-https://developer.mozilla.org/ko/docs/Web/HTTP/Cookies
+## 참고
+[MDN](https://developer.mozilla.org/ko/docs/Web/HTTP/Cookies)
