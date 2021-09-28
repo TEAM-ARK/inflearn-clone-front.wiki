@@ -63,7 +63,7 @@ Secure / HttpOnly / Path / Domain / samesite
 - 장바구니
 
 `document.cookie` 프로퍼티를 이용하면 브라우저에서 쿠키에 접근이 가능하며 읽고 쓰기가 가능하다. 쿠키의 이름과 값엔 특별한 제약이 없으나 유효성을 일관성 있게 유지하기 위해 반드시 내장 함수 `encodeURIComponent`를 사용하여 이스케이프 처리해줘야 한다.
-```
+```javascript
 // 쿠키 읽기
 alert( document.cookie ); // cookie1=value1; cookie2=value2;...
 
