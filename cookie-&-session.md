@@ -49,11 +49,12 @@ Cookie: yummy_cookie=choco; tasty_cookie=strawberry
 Set-Cookie: yummy_cokie=choco; Expires=Wed, 21 Oct 2015 07:28:00 GMT;
 ```
 
-Secure / HttpOnly / Path / Domain
+Secure / HttpOnly / Path / Domain / samesite
 - 쿠키를 제어하는 옵션
   - Secure : https 프로토콜 상에서 암호화 된 요청일 경우에만 전송
   - HttpOnly : Cross-site 스크립팅 공격을 방지한다. JS의 `document.cookie` API에서 접근이 불가능
   - Domain & Path : 쿠키를 특정 Domain & Path에서만 제한하고 싶은 경우, 하위 도메인에서도 동작함
+  - samesite : XSRF 보호 토큰 없이 크로스 사이트 요청 위조를 막을 수 있는 옵션, `samesite=strict` 옵션이 있는 쿠키는 외부에서 요청을 보낼때 쿠키 전송이 절대 일어나지 않는다
 
 쿠키의 용도
 - 로그인 상태 유지
@@ -61,7 +62,7 @@ Secure / HttpOnly / Path / Domain
 - 최근 검색 상품 추천
 - 장바구니
 
-document.cookie 프로퍼티를 이용하면 브라우저에서 쿠키에 접근이 가능하며 읽고 쓰기가 가능하다
+`document.cookie` 프로퍼티를 이용하면 브라우저에서 쿠키에 접근이 가능하며 읽고 쓰기가 가능하다. 쿠키의 이름과 값엔 특별한 제약이 없으나 유효성을 일관성 있게 유지하기 위해 반드시 내장 함수 `encodeURIComponent`를 사용하여 이스케이프 처리해줘야 한다.
 ```
 // 쿠키 읽기
 alert( document.cookie ); // cookie1=value1; cookie2=value2;...
@@ -69,6 +70,16 @@ alert( document.cookie ); // cookie1=value1; cookie2=value2;...
 // 쿠키 쓰기
 document.cookie = "user=John"; // 이름이 'user'인 쿠키의 값만 갱신함
 alert(document.cookie); // 모든 쿠키 보여주기
+
+
+// 특수 값(공백)은 인코딩 처리해 줘야 합니다.
+let name = "my name";
+let value = "John Smith"
+
+// 인코딩 처리를 해, 쿠키를 my%20name=John%20Smith 로 변경하였습니다.
+document.cookie = encodeURIComponent(name) + '=' + encodeURIComponent(value);
+
+alert(document.cookie); // ...; my%20name=John%20Smith
 ```
 
 # Session
@@ -90,5 +101,18 @@ alert(document.cookie); // 모든 쿠키 보여주기
 보안
 세션 아이디를 훔친다면 사용자 정보를 사용하여 로그인이 가능하다. https로 통신하는것이 보안상 좋으며 쿠키와 마찬가지로 세션의 옵션을 secure true로 하면 https에서만 요청/응답이 가능하며 HttpOnly true로 하면 JS를 통하여 세션 쿠키를 사용할 수 없도록 강제가 가능하다
 
+프론트에서 우아하게 쿠키 조회하기
+```javascript
+// 쿠키 조회
+const cookies = Object.fromEntries(
+  document.cookie.split(';').map((cookie) => cookie.trim().split('=')),
+);
+
+// 원하는 key를 확인하고 싶은 경우
+const isExistCookie = Object.prototype.hasOwnProperty.call(cookies, [target-cookie]);
+```
+
 ## 참고
 [MDN](https://developer.mozilla.org/ko/docs/Web/HTTP/Cookies)
+[핸드북](https://ko.javascript.info/cookie)
+[프론트에서 우아하게 쿠키 조회](https://dev-bolam.tistory.com/entry/%F0%9F%8D%AA-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%EC%97%90%EC%84%9C-%EC%9A%B0%EC%95%84%ED%95%98%EA%B2%8C-%EC%BF%A0%ED%82%A4%EB%A5%BC-%EA%B4%80%EB%A6%AC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
