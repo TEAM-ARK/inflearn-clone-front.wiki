@@ -15,7 +15,70 @@ HTTP 프로토콜에는 비연결성 (Connectionless)과 비상태성 (Stateless
 3. 트래킹 (Tracking)
 - 사용자의 행동과 패턴 분석
 
-클라이언트가 서버에 요청을 하면 서버가 응답시 쿠키에 저장하고자하는 정보를 헤더의 `Set-Cookie`로 전달한다
+클라이언트가 서버에 요청을 하면 서버가 응답시 쿠키에 저장하고자하는 정보를 헤더의 `Set-Cookie`로 전달한다.
 ```
 Set-Cookie: <cookie-name>=<cookie-value>
 ```
+
+클라이언트는 쿠키를 응답받은 후 서버로 전송하는 모든 요청에 저장된 쿠키를 헤더의 `Cookie`로 전달한다.
+```
+Cookie: <cookie-name>=<cookie-value>
+```
+
+서버가 쿠키와 함께 아래와 같은 응답을 클라이언트에 전달했다면
+```
+HTTP/1.0 200 OK
+Content-type: text/html
+Set-Cookie: yummy_cookie=choco
+Set-Cookie: tasty_cookie=strawberry
+
+[page content]
+```
+
+클라이언트는 저장된 쿠키를 헤더에 포함해 요청을 보낸다.
+```
+GET /sample_page.html HTTP/1.1
+Host: www.example.org
+Cookie: yummy_cookie=choco; tasty_cookie=strawberry
+```
+
+브라우저가 종료되더라도 쿠키를 유지하고 싶으면 Permanent 쿠키를 이용하면 된다. 쿠키 생성시 `Expires & Max-Age` 옵션을 추가하면 된다.
+- Expires : 쿠키가 만료 될 날짜를 지정
+- Max-Age : 현재 시간을 기준으로 얼만큼 유지시킬지 결정
+```
+Set-Cookie: yummy_cokie=choco; Expires=Wed, 21 Oct 2015 07:28:00 GMT;
+```
+
+Secure / HttpOnly / Path / Domain
+- 쿠키를 제어하는 옵션
+  - Secure : https 프로토콜 상에서 암호화 된 요청일 경우에만 전송
+  - HttpOnly : Cross-site 스크립팅 공격을 방지한다. JS의 `document.cookie` API에서 접근이 불가능
+  - Domain & Path : 쿠키를 특정 Domain & Path에서만 제한하고 싶은 경우, 하위 도메인에서도 동작함
+
+쿠키의 용도
+- 로그인 상태 유지
+- 7일간 다시 보지 않기 (쿠키의 날짜를 기록하여 다시 방문하였을때 시간차를 이용)
+- 최근 검색 상품 추천
+- 장바구니
+
+# Session
+쿠키만을 사용하여 아이디, 비밀번호를 쿠키에 저장한다면 로그인 상태의 유지는 가능하나 보안상 큰 문제가 발생한다. Session은 비밀번호와 같은 인증 정보를 쿠키에 저장하지 않고 사용자 식별자인 `JSESSIONID`를 저장한다. 서버에는 인증 정보 및 ID에 해당하는 로그인 상태, 시간, 만료기한 등의 정보를 저장한다. 서버는 보안상의 문제로 인증에 Session을 사용한다.
+
+세션의 동작 순서
+1. 클라이언트가 서버에 요청을 보낸다 (첫 요청은 세션 ID가 없음)
+2. 서버에서 쿠키 값에 session id 없는 것을 확인하고 발급하여 응답
+3. 클라이언트는 전달받은 session id값을 요청마다 쿠키 헤더에 넣어서 요청
+4. 서버는 session id를 확인하여 사용자 식별
+5. 클라이언트가 로그인을 요청 할 때 마다 서버는 새로운 session id를 발급하여 응답
+6. 클라이언트 종료시 session id 제거, 서버에서 session 제거
+
+세션 특징
+- 세션 아이디는 브라우저 단위로 저장되고 삭제된다
+- 로그아웃 후 로그인시 새로운 사용자로 인식하여 새로운 세션이 생성된다
+- 사용자가 요청 할 때 마다 필요한 정보를 세션에 담아두면 DB에 접근할 필요가 없어 효율적이다
+
+보안
+세션 아이디를 훔친다면 사용자 정보를 사용하여 로그인이 가능하다. https로 통신하는것이 보안상 좋으며 쿠키와 마찬가지로 세션의 옵션을 secure true로 하면 https에서만 요청/응답이 가능하며 HttpOnly true로 하면 JS를 통하여 세션 쿠키를 사용할 수 없도록 강제가 가능하다
+
+참고
+https://developer.mozilla.org/ko/docs/Web/HTTP/Cookies
