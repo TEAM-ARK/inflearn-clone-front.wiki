@@ -31,7 +31,42 @@ LGPL은 라이브러리로 사용하여 프로그램을 개발하고 판매/배�
 - [WYSIWYG 방식이란](https://www.umain.kr/entry/%EC%9C%84%EC%A7%80%EC%9C%84%EA%B7%B8WYSIWYG-%EA%B8%B0%EC%88%A0)
 
 ## 2. 다른 에디터들은 어떤 것들이 있는가
-- 작성 예정
+이 글은 https://blog.hubspot.com/website/best-wysiwyg-html-editor 를 번역해서 정리한 내용으로 오역이나 의역, 개인 의견이 포함되어 있을 수 있습니다.
+
+### 2-1. CKEditor
+![](https://blog.hubspot.com/hs-fs/hubfs/HubSpot%20%7C%207%20Best%20WYSIWYG%20HTML%20Editors.png?width=1500&name=HubSpot%20%7C%207%20Best%20WYSIWYG%20HTML%20Editors.png)
+- 브라우저 기반의 서식이 있는 에디터
+- 필요한 콘텐츠 처리 기능을 웹으로 가져올 수 있는 플러그인 기반 아키텍처로 확장 가능합니다.
+- 거의 15년 동안 시장에서 CKEditor는 광범위한 기능과 레거시 소프트웨어 호환성을 갖춘 가장 평판이 좋은 편집자 중 하나로서 이 목록에 자리를 잡았습니다.
+- 사용자에 따르면 설정의 용이성은 최고의 특성 중 하나입니다. CKEditor의 다른 이점으로는 빠른 로딩(개발 시간 절약)과 수동으로 편집하여 서버에 업로드하지 않고도 프로젝트를 즉시 수정할 수 있는 기능이 있습니다.
+
+### 2-2. Editor.js
+![](https://blog.hubspot.com/hs-fs/hubfs/HubSpot%20%7C%207%20Best%20WYSIWYG%20HTML%20Editors-4.png?width=1500&name=HubSpot%20%7C%207%20Best%20WYSIWYG%20HTML%20Editors-4.png)
+- Editor.js는 오픈 소스 편집기입니다. 이동하고 재정렬할 수 있는 콘텐츠 블록을 편집할 수 있습니다.
+- 블록을 클릭하면 해당 특정 블록에 사용할 수 있는 특정 옵션이 표시됩니다. 마찬가지로 텍스트 내용을 클릭하면 텍스트 서식 및 인라인 스타일에 대한 옵션이 나타납니다.
+- Editor.js는 API(응용 프로그래밍 인터페이스) 덕분에 확장 및 연결 가능하도록 설계되었습니다. 또한 JSON 출력 형식으로 깨끗한 데이터를 반환합니다.
+
+### 2-3. TinyMCE
+![](https://blog.hubspot.com/hs-fs/hubfs/HubSpot%20%7C%207%20Best%20WYSIWYG%20HTML%20Editors-1.png?width=1500&name=HubSpot%20%7C%207%20Best%20WYSIWYG%20HTML%20Editors-1.png)
+- TinyMCE는 Evernote, Atlassian 및 Medium을 포함한 많은 제품의 뒤에 있는 서식 있는 텍스트 편집기입니다.
+- 개발자에 따르면 TinyMCE의 목표는 다른 개발자가 아름다운 웹 콘텐츠 솔루션을 구축할 수 있도록 돕는 것입니다.
+- 통합하기 쉽고 클라우드 기반, 자체 호스팅 또는 하이브리드 환경에 배포할 수 있습니다. 설정을 통해 Angular, React 및 Vue와 같은 프레임워크를 통합할 수 있습니다.
+- TinyMCE는 표 생성 및 편집, 글꼴 패밀리 설정, 글꼴 검색 및 교체, 글꼴 크기 변경 등의 기능을 사용하여 디자인을 완벽하게 제어할 수 있습니다.
+
+### 2-4. Quill
+![](https://blog.hubspot.com/hs-fs/hubfs/free%20Quill%20WYSIWYG%20editor.jpg?width=1500&name=free%20Quill%20WYSIWYG%20editor.jpg)
+
+- Quill은 확장 및 사용자 정의를 염두에 두고 구축된 무료 오픈 소스 WYSIWYG 편집기입니다.
+- 모듈식 아키텍처와 표현형 API 덕분에 Quill 코어로 시작한 다음 모듈을 사용자 정의하거나 필요에 따라 이 서식 있는 텍스트 편집기에 고유한 확장을 추가할 수 있습니다.
+- Quill은 모든 사용자 정의 콘텐츠 및 형식을 지원하므로 포함된 슬라이드 데크, 대화형 체크리스트, 3D 모델 등을 추가할 수 있습니다.
+- 이 편집기는 완전히 사용자 정의할 수 있고 더 풍부하고 대화형 콘텐츠를 지원할 수 있기 때문에 개인이 소규모 프로젝트와 Fortune 500대 기업 모두에서 사용합니다.
+
+### 2-5. Summernote
+- Summernote는 Bootstrap 또는 jQuery로 로드할 수 있는 간단한 WYSIWYG 편집기입니다.
+- 플러그인을 사용하여 이 편집기를 사용자 정의하고 확장할 수 있습니다.
+
+### 참고
+- https://blog.hubspot.com/website/best-wysiwyg-html-editor
 
 ## 3. 에디터 사용해보기
 - 작성 예정
@@ -41,3 +76,4 @@ LGPL은 라이브러리로 사용하여 프로그램을 개발하고 판매/배�
 
 ## 원문
 - [tinyMCE 텍스트 에디터](https://velog.io/@gth1123/tinyMCE-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%97%90%EB%94%94%ED%84%B0)
+- [웹 WYSIWYG HTML 에디터들](https://velog.io/@gth1123/%EC%9B%B9-WYSIWYG-HTML-%EC%97%90%EB%94%94%ED%84%B0%EB%93%A4)
