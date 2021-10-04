@@ -154,3 +154,4 @@ LGPL은 라이브러리로 사용하여 프로그램을 개발하고 판매/배�
 ## 원문
 - [tinyMCE 텍스트 에디터](https://velog.io/@gth1123/tinyMCE-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%97%90%EB%94%94%ED%84%B0)
 - [웹 WYSIWYG HTML 에디터들](https://velog.io/@gth1123/%EC%9B%B9-WYSIWYG-HTML-%EC%97%90%EB%94%94%ED%84%B0%EB%93%A4)
+- [tinyMCE WYSIWYG 사용](https://velog.io/@gth1123/tinyMCE-WYSIWYG-%EC%82%AC%EC%9A%A9)
