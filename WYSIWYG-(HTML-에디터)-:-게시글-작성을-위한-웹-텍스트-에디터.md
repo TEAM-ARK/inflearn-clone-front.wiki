@@ -69,7 +69,84 @@ LGPL은 라이브러리로 사용하여 프로그램을 개발하고 판매/배�
 - https://blog.hubspot.com/website/best-wysiwyg-html-editor
 
 ## 3. 에디터 사용해보기
-- 작성 예정
+### 에디터 적용하기
+
+회원 가입을 하면 API가 발급된다.
+- e.g., asdfasdf
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://cdn.tiny.cloud/1/asdfasdf/tinymce/5/tinymce.min.js" referrerpolicy="origin"></script>
+</head>
+<body>
+  <textarea>
+    Welcome to TinyMCE!
+  </textarea>
+  <script>
+    tinymce.init({
+      selector: 'textarea',
+      plugins: 'a11ychecker advcode casechange export formatpainter linkchecker autolink lists checklist media mediaembed pageembed permanentpen powerpaste table advtable tinycomments tinymcespellchecker',
+      toolbar: 'a11ycheck addcomment showcomments casechange checklist code export formatpainter pageembed permanentpen table',
+      toolbar_mode: 'floating', 
+      tinycomments_mode: 'embedded',
+      tinycomments_author: 'Author name', 
+    })
+  </script>
+</body>
+</html>
+```
+- 발급된 API를 이용해서 tinyMCE WYSIWIG를 사용할 수 있다.
+
+![](https://images.velog.io/images/gth1123/post/b3151ca8-69cc-4e6e-8f01-e3c7d9dbedcb/image.png)
+
+사용 전에 tiny 웹사이트에서 등록한 도메인만 사용이 가능하다.
+
+![](https://images.velog.io/images/gth1123/post/f25995c8-0661-4ec3-b847-6e0c82a6168b/image.png)
+
+- API를 사용하지 않거나 도메인에 등록하지 않으면 아래와 같이 표시 된다.
+![](https://images.velog.io/images/gth1123/post/ad4f613a-1a62-4295-a824-30ca366082ce/image.png)
+
+#### react에서 사용하기
+- https://www.tiny.cloud/docs/integrations/react/#tinymcereactintegrationquickstartguide
+
+- npm install --save @tinymce/tinymce-react
+- .env 파일 만들기
+  - REACT_APP_TINYMCE_KEY=[tinyMCE에서 발급받은 API key]
+    - 리액트에선 환경변수 앞에 항상 'REACT_APP_'을 붙여줘야 인식한다.
+
+```javascript
+    <>
+      <Editor
+        apiKey={process.env.REACT_APP_TINYMCE_KEY}
+        onInit={(evt, editor) => (editorRef.current = editor)}
+        initialValue="<p>This is the initial content of the editor.</p>"
+        init={{
+          height: 500,
+          menubar: false,
+          plugins: [
+            'advlist autolink lists link image charmap print preview anchor',
+            'searchreplace visualblocks code fullscreen',
+            'insertdatetime media table paste code help wordcount',
+          ],
+          toolbar:
+            'undo redo | formatselect | ' +
+            'bold italic backcolor | alignleft aligncenter ' +
+            'alignright alignjustify | bullist numlist outdent indent | ' +
+            'removeformat | help',
+          content_style:
+            'body { font-family:Helvetica,Arial,sans-serif; font-size:14px }',
+        }}
+      />
+      <button onClick={log}>Log editor content</button>
+    </>
+```
+
+
+### 에디터 세부 설정
+- https://www.tiny.cloud/docs/
+- https://www.npmjs.com/package/tinymce
+
 
 ## 4. 에디터 적용하기
 - 작성 예정
