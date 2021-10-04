@@ -1,3 +1,7 @@
+# WYSIWYG
+- What You See Is What You Get : 보는 대로 얻는다.
+- 문서 편집 과정에서 화면에 포맷된 낱말, 문장이 출력물과 동일하게 나오는 방식
+
 ## 1. 인프런에서 사용 중인 에디터
 ### 인프런에서 사용하는 웹 텍스트 에디터는?
 
@@ -24,7 +28,7 @@ LGPL은 라이브러리로 사용하여 프로그램을 개발하고 판매/배�
 
 ### 참고
 - [공개 SW 라이센스 GPL, LGPL, BSD](https://darkpgmr.tistory.com/89)
-
+- [WYSIWYG 방식이란](https://www.umain.kr/entry/%EC%9C%84%EC%A7%80%EC%9C%84%EA%B7%B8WYSIWYG-%EA%B8%B0%EC%88%A0)
 
 ## 2. 다른 에디터들은 어떤 것들이 있는가
 - 작성 예정
