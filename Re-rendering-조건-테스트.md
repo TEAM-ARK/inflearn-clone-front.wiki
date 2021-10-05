@@ -85,7 +85,7 @@ export default TestPage;
 - 테스트는 했으나 첨부는 하지 않겠다.
 - 바뀐 prop이 적용되는 컴포넌트만 re-rendering 된다.
 
-### 고찰
+## 고찰
 - state가 변화하면 styled-component를 사용한 모든 컴포넌트들이 re-rendering되기 때문에 이것이 성능에 얼마나 영향을 미치는지는 따로 확인할 방법을 생각해봐야할 것이다.
 - 자칫 issue #83 만 생각해서 state가 변하면 모든 엘리먼트가 re-rendering되는 줄 알았는데 그것은 아니었다.
   - styled-component를 사용하거나
@@ -102,10 +102,10 @@ export default TestPage;
 
 개인적으론 굳이 눈에 띄게 성능에 문제가 있는 경우가 아니라면 굳이 re-rendering을 꼼꼼하게 고려하지 않아도 될 것 같다.
 
-### 참고
+## 참고
 - https://seungddak.tistory.com/109
 - [테스트 코드](https://github.com/TaehwanGo/playground/commit/e0fa5994ace82e68cd7dec125e26e8c13c919c42)
 - [원문](https://velog.io/@gth1123/re-rendering-conditions)
 
-### 나중에 읽어볼 글
+## 나중에 읽어볼 글
 - https://felixgerschau.com/react-rerender-components/
