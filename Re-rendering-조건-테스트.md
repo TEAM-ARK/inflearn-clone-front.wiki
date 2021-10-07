@@ -188,6 +188,8 @@ const CourseLayout = React.memo(({ children }: IProps) => {
 ![](https://images.velog.io/images/gth1123/post/fce52b03-aa5d-49b5-bdd8-eb7548800f1a/%EB%85%B9%ED%99%94_2021_10_07_06_03_33_557.gif)
 - #87에서 개선된 코드가 반영되지 않은 기존코드도 사실은 react dev tool과 달리 실제 브라우저 DOM에 의해 re-render되는 것은 달랐다.
 - 그래도 개선된 코드가 의미가 없는 것은 아니다. render 함수의 실행은 두 가지 단점을 방지 할 수 있기 때문이다.
+  - 1) React는 UI를 업데이트해야 하는지 여부를 확인하기 위해 각 구성 요소에서 diffing 알고리즘을 실행해야 합니다.
+  - 2) 이러한 렌더 함수 또는 함수 구성 요소의 모든 코드가 다시 실행됩니다.
 - 그리고 실제로 javascript 코드의 실행양 자체가 줄어들어서 성능향상이 있을 수 있다.
 - 다행인 것은 생각보다 react는 똑똑해서 실제로 변화된 element만 re-render한다는 것이다.
   
