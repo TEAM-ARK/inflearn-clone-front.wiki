@@ -75,3 +75,9 @@ virtual dom이 실제로 변경된 영역만 re-rendering을 하도록 한다.
 
 ### 결론
  렌더링이 느린 것이 체감이 되어 최적화를 해야된다면 styled components를 사용한 곳엔 전부 useMemo를 사용하거나 컴포넌트 분리 시 최대한 useState를 사용을 자제하고 useRef를 사용하는 것이 좋을 것 같다.
+
+### 관련 글 링크
+- https://github.com/Ark-inflearn/inflearn-clone-front/issues/83
+- https://github.com/Ark-inflearn/inflearn-clone-front/issues/88
+- https://github.com/Ark-inflearn/inflearn-clone-front/wiki/Re-rendering-%EC%A1%B0%EA%B1%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8
+- [원문](https://velog.io/@gth1123/React-rendering-performance-test)
