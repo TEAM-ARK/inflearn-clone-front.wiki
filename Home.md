@@ -17,13 +17,13 @@
   - [[Typescript] Type vs Interface](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/%5BTypescript%5D-Type-vs-Interface)
 
 ## 📜 React
-### UI
+### ✨ UI
   - [[React] React list component with Redux](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/React-list-component-with-Redux)
   - [[React] React query](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/React-query)
   - [[React] Modal 적용을 위한 Portal](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/Modal-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%A5%BC-%EC%9C%84%ED%95%9C-Portal-%EA%B8%B0%EB%8A%A5)
   - [react drag and drop list](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/react-drag-and-drop-list)
 
-### Rendering
+### 🎨 Rendering
   - [Re rendering 조건 테스트](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/Re-rendering-%EC%A1%B0%EA%B1%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8)
   - [React rendering performance test](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/React-rendering-performance-test)
 
