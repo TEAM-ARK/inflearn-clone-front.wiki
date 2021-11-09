@@ -27,6 +27,9 @@
   - [Re rendering 조건 테스트](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/Re-rendering-%EC%A1%B0%EA%B1%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8)
   - [React rendering performance test](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/React-rendering-performance-test)
 
+### 📑Next.js
+  - [Next.js-version-12](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/Next.js-version-12)
+
 ## 📜 Node
   - [npm cli flag: `force` and `legacy peer deps`](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/npm-cli-flag:-%60--force%60-and-%60--legacy-peer-deps%60)
   - [npm install과 npm ci의 차이](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/npm-install%EA%B3%BC-npm-ci%EC%9D%98-%EC%B0%A8%EC%9D%B4)
