@@ -43,7 +43,7 @@ Update today by running `npm i next@latest`.
 
 
 
-### 1. Faster builds and Fast Refresh with Rust compiler
+### Faster builds and Fast Refresh with Rust compiler
 
 원래 Babel로 컴파일 했었다가 이번에 컴파일러를 Rust로 완전히 새롭게 바꾸면서 빌드와 새로고침 속도가 빨라졌다는 내용
 - 최대 3배까지 더 빨라진 새로고침
