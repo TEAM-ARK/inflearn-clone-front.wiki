@@ -4,6 +4,7 @@
 
 ** Next.js 12 공식 영상 및 문서 **
 >https://youtu.be/dMBYI7pTR4Q
+
 >https://nextjs.org/blog/next-12
 
 Update today by running `npm i next@latest`.
