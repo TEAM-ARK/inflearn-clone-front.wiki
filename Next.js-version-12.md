@@ -19,17 +19,15 @@ Update today by running `npm i next@latest`.
 - [React 18 버전](https://reactjs.org/blog/2021/06/08/the-plan-for-react-18.html)
   - 다음 포스트에서 정리하자
 - Suspense 뿐만 아니라 Native Next.js APIs가 이제 지원된다.
-  - 뭔지 잘 모르겠다.
 
 #### 4. `<Image />` AVIF 지원
 - webP보다 20% 압출률이 더 좋은 AVIF 포맷 지원
-  - [ ] webP, AVIF 포맷 알아보기
+
 #### 5. Bot-aware ISR Fallback
 - 웹 크롤러에 최적화된 SEO
 
 #### 6. Native ES Modules Support
 - 표준화된 모듈 시스템과의 연계
-  - 뭔지 모르겠고
 
 #### 7. URL Imports (alpha)
 - Import packages from any URL, no installs required
@@ -49,7 +47,6 @@ Update today by running `npm i next@latest`.
 원래 Babel로 컴파일 했었다가 이번에 컴파일러를 Rust로 완전히 새롭게 바꾸면서 빌드와 새로고침 속도가 빨라졌다는 내용
 - 최대 3배까지 더 빨라진 새로고침
 - 최대 5배까지 더 빨라진 빌드
--> 굉장히 기대되는 부분이다. CRA보단 빌드가 빠른 느낌이긴 했지만 저장된 부분이 반영되는 속도는 좀 느린감이 있었는데 빨리 적용해보고 싶다.
 
 The Rust compiler is built on [SWC](https://swc.rs/), an open platform for the next generation of fast tooling.
 ![](https://images.velog.io/images/gth1123/post/bafca5c5-6eb6-4926-a4a4-ee7965bf3520/image.png)
@@ -63,7 +60,6 @@ The Rust compiler is built on [SWC](https://swc.rs/), an open platform for the n
 module.exports = {
   swcMinify: true
 }
-// 이게 무엇을 의미하는 코드인지는 잘 모르겠다.
 ```
 
 ### Introducting Middleware
@@ -80,7 +76,7 @@ export function middleware(req, ev) {
 }
 ```
 
-- 미들웨어를 쓴다면 페이지 접근 권한이 없는 경우 리다이렉트 하는 것을 여기에서 처리해도 될 것 같다.
+(미들웨어를 쓴다면 페이지 접근 권한이 없는 경우 리다이렉트 하는 것을 여기에서 처리해도 될 것 같다.)
 
 #### 미들웨어에 대한 정보 더 보기
 - https://nextjs.org/docs/middleware
@@ -190,8 +186,7 @@ module.exports = {
 - target in next.config.js is no longer needed.
 - next/image now uses a span as the wrapping element instead of a div.
 - The minimum Node.js version has been bumped from 12.0.0 to 12.22.0, which is the first version of Node.js with native ES modules support.
-  - 내 노드버전을 확인해보니 12.18이다. 버전을 올려야겠다.
-  ![](https://images.velog.io/images/gth1123/post/65db5109-117f-4e95-b099-2a1629dff37f/image.png)
+
 
 
 ### 참고
