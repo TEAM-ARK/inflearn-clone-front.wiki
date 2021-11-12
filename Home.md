@@ -30,6 +30,7 @@
 ### 📑Next.js
   - [Next.js-version-12](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/Next.js-version-12)
   - [Next.js Pre rendering and Data Fetching](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/Next.js-Pre-rendering-and-Data-Fetching)
+  - [Next.js 12 적용 후기](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/Next.js-12-%EC%A0%81%EC%9A%A9-%ED%9B%84%EA%B8%B0)
 
 ## 📜 Node
   - [npm cli flag: `force` and `legacy peer deps`](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/npm-cli-flag:-%60--force%60-and-%60--legacy-peer-deps%60)
