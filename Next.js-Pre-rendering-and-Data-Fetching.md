@@ -72,6 +72,15 @@ export default Blog
   - https://github.com/Ark-inflearn/inflearn-clone-front/issues/107
     - [ ] 가능한 방법이 있는지 확인해보기
 
+### Next.js 12 버전의 React Server Components
+![image](https://user-images.githubusercontent.com/58352248/141493885-7a9f15c8-6f0e-4311-92b6-4b18028856ff.png)
+
+#### 문제점1 : React 18버전이 필요하지만 material UI의 dependency 조건과 맞지 않아 설치 불가능
+-> React 18버전 정식 출시 및 material UI 버전 올린 뒤 다시 시도할 예정
+
+#### 문제점2 : Typescript에서 아직 지원이 안되는 것으로 보임
+- ts파일로 만들 경우 jsx 문법 사용 불가능
+
 ### 참고
 - https://medium.com/%EB%8F%84%EA%B9%A8%EB%B9%84-%EC%9D%B4%EC%95%BC%EA%B8%B0/getstaticprops%EC%99%80-getserversideprops-in-next-js-ab076c253d2c
 - https://nextjs.org/learn/basics/data-fetching/with-data
