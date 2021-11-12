@@ -136,4 +136,4 @@ fetch를 사용해서 데이터를 가져온 뒤 props를 return 한 것을 컴�
 - https://nextjs.org/docs/basic-features/pages#server-side-rendering
 - https://kyounghwan01.github.io/blog/React/next/getInitialProps/
 - https://velog.io/@gth1123/Next.js-Pre-rendering-and-Data-Fetching
-https://velog.io/@gth1123/Next.js-getServerSideProps
+- https://velog.io/@gth1123/Next.js-getServerSideProps
