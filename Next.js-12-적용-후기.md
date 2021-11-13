@@ -60,7 +60,7 @@
     - console.log도 서버(node.js) 터미널에 찍힘
   - 아직은 언제 어떻게 써야할지 지켜봐야겠다
   - 완전히 MVC 패턴처럼 서버에서 코딩하는 느낌이다
-    - [ ] MVC vs. MVVM 디자인 패턴 정리하기
+    - https://velog.io/@gth1123/MVC-MVP-MVVM
 - Next.js 공식 예제 코드
   - https://github.com/vercel/examples/tree/main/edge-functions
 - 미들웨어에서 redirect를 해당 미들웨어가 포함된 라우터 폴더로 보내면 무한 루프에 빠짐
