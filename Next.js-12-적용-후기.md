@@ -49,5 +49,111 @@
 시간측정을 손으로 스탑워치를 들고 측정한 것이기 때문에 정확하지 않을 수도 있다.
 
 
-## 참고
+
+
+# Next.js middleware
+- 간단하게 테스트
+  - course/[id] 에 미들웨어를 만들기
+  - id가 1이 아니면 404 화면을 띄우기
+    - 404 화면 컴포넌트 필요
+    - \_middleware.ts 에선 리액트 컴포넌트 문법(jsx or tsx)를 사용할 수 없음
+  - 서버쪽 코드라고 생각하면 될 것 같다
+    - console.log도 서버(node.js) 터미널에 찍힘
+  - 아직은 언제 어떻게 써야할지 지켜봐야겠다
+  - 완전히 MVC 패턴처럼 서버에서 코딩하는 느낌이다
+    - [ ] MVC vs. MVVM 디자인 패턴 정리하기
+- Next.js 공식 예제 코드
+  - https://github.com/vercel/examples/tree/main/edge-functions
+- 미들웨어에서 redirect를 해당 미들웨어가 포함된 라우터 폴더로 보내면 무한 루프에 빠짐
+
+
+### 공식 사이트 에제
+#### auth
+```typescript
+import { NextRequest, NextResponse } from 'next/server';
+import { setUserCookie } from '@lib/auth'
+
+export function middleware(req: NextRequest) {
+  // Add the user token to the response
+  return setUserCookie(req, NextResponse.next())
+}
+```
+
+#### json
+```typescript
+import type { NextRequest } from 'next/server';
+
+export function middleware(req: NextRequest) {
+  return new Response(JSON.stringify({ message: 'hello world!' }), {
+    status: 200,
+    headers: {
+      'Content-Type': 'application/json',
+    },
+  });
+}
+```
+
+#### bot detected
+```typescript
+import { botdEdge } from '@lib/botd';
+import demoMiddleware from '@lib/demo-middleware';
+import { first } from '@lib/utils';
+import { NextRequest, NextResponse } from 'next/server';
+
+async function handler(req: NextRequest) {
+  // Do light bot detection for all requests excluding
+  // all static files but favicon.ico.
+  const res = await botdEdge(req, {
+    // The request id is excluded for demo purposes because
+    // Botd remembers your request id and will always show
+    // you the /bot-detected page if you're a bot, and
+    // never if you have been identified as a human
+    useRequestId: false,
+  });
+  if (res && res.status !== 200) {
+    // Bot detected!
+    const rewrite = NextResponse.rewrite('/bot-detected');
+    res.headers.forEach((v, k) => rewrite.headers.set(k, v));
+    return rewrite;
+  }
+  return res;
+}
+
+// if you are using this example as reference,
+// feel free to remove the wrapping here which
+// is only here to serve this demo
+export const middleware = first(demoMiddleware, handler);
+
+// https://github.com/vercel/examples/tree/main/edge-functions/bot-protection-botd/pages
+```
+
+# Next.js <Image />
+
+이번에 next.js의 `<Image />` 에서 AVIF 포맷을 지원한다고 해서 Image 태그를 다시 한번 사용해봤다.
+- AVIF 포맷 : 용량이 더 적은 파일 형식(.jpg, .png 같은 것)
+  - https://itigic.com/ko/heif-and-avif-image-photography-formats-differences/
+
+### Image 태그 사용 후기
+- https://nextjs.org/docs/api-reference/next/image
+- 다른 도메인의 asset(image 등)을 가져올 때
+  - https://nextjs.org/docs/messages/next-image-unconfigured-host
+- Error: Image with src "https://cdn.inflearn.com/assets/brand/brand_logo.png" must use "width" and "height" properties or "layout='fill'" property.
+  - Image 태그는 불편한게 항상 width, height을 지정해줘야 됨
+
+```javascript
+// next.config.js
+module.exports = {
+  images: {
+    domains: ['assets.example.com'],
+  },
+};
+```
+
+- width와 height을 지정할 때 '80%'를 입력값을 주면 80px로 인식함 : 스타일링이 불편함
+  - %를 이해 못 하는 것 같음
+- `Image` 태그는 거의 사용 안 할 것 같음
+
+# 참고
 - https://velog.io/@gth1123/Next.js-11-vs-12-%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC-%EB%B9%84%EA%B5%90
+- https://velog.io/@gth1123/Next.js-middleware
+- https://velog.io/@gth1123/Next.js-Image
