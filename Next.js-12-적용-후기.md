@@ -1,7 +1,6 @@
 # 컴파일러 변경으로 인한 refresh, build 시간 감소 비교
 이번 next.js 12버전 업데이트에서 Babel 컴파일러에서 SWC(Rust) 컴파일러로 바뀌었다.
 
-### TL;DR
 #### refresh, build 시간 비교
 
 - build time
