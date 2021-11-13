@@ -126,7 +126,7 @@ export const middleware = first(demoMiddleware, handler);
 // https://github.com/vercel/examples/tree/main/edge-functions/bot-protection-botd/pages
 ```
 
-# Next.js <Image />
+# Next.js `<Image />`
 
 이번에 next.js의 `<Image />` 에서 AVIF 포맷을 지원한다고 해서 Image 태그를 다시 한번 사용해봤다.
 - AVIF 포맷 : 용량이 더 적은 파일 형식(.jpg, .png 같은 것)
