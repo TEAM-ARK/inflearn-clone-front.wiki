@@ -37,6 +37,7 @@
   - [npm install과 npm ci의 차이](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/npm-install%EA%B3%BC-npm-ci%EC%9D%98-%EC%B0%A8%EC%9D%B4)
   - [npm fund, npm audit fix](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/npm-fund,-npm-audit-fix)
   - [Debugging과 환경변수 NODE_OPTIONS=' inspect'](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/Debugging%EA%B3%BC-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-NODE_OPTIONS='--inspect')
+  - [git clone 후 npm install 했을 때 package lock.json이 변경되는 문제 해결하기](https://github.com/TEAM-ARK/inflearn-clone-front/wiki/git-clone-%ED%9B%84-npm-install-%ED%96%88%EC%9D%84-%EB%95%8C-package-lock.json%EC%9D%B4-%EB%B3%80%EA%B2%BD%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
 
 ## 📜 협업
   - [[Github] 깃허브로 협업하기](https://github.com/Ark-inflearn/inflearn-clone-front/wiki/%EA%B9%83%ED%97%88%EB%B8%8C%EB%A1%9C-%ED%98%91%EC%97%85%ED%95%98%EA%B8%B0)
