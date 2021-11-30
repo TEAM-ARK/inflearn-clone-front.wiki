@@ -35,3 +35,7 @@ next.js를 https로 접속 가능하게 위해 custom server로 설정하지 않
    local-ssl-proxy --source 3001 --target 3000를 실행시켜줍니다.
    ```
 4. https://localhost:3001 로 접속하면 `연결이 비공개로 설정되어 있지 않습니다.`라는 화면이 나타날텐데 이 때 `안전 페이지로 돌아가기 버튼` 옆에 `고급`을 누르고 `안전하지 않음`으로 이동을 하면 https로 접속을 할 수 있게 됩니다. 
+
+## 참고
+[local-ssl-proxy](https://www.npmjs.com/package/local-ssl-proxy)
+[local-ssl-proxy의 깃헙 저장소](https://github.com/cameronhunter/local-ssl-proxy)
